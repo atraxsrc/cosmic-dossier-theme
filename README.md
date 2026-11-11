@@ -210,7 +210,7 @@ Firefox and the shell layer do not follow the toggle; those are per-rice files.
 | Where | Setting |
 |-------|---------|
 | Fonts | Interface `Maple Mono Normal`, monospace `Maple Mono Normal NFM` |
-| Icons | Cosmic-Dossier-Rust |
+| Icons | Cosmic-Dossier-Ink |
 | Windows | Minimize / maximize buttons hidden, theme applied to GNOME apps |
 | Terminal | Maple Mono 15 (weights 500 / bold 800 / dim 300), opaque, no header bar, Dossier (light scheme) |
 
@@ -696,13 +696,13 @@ cp btop/Dossier.theme ~/.config/btop/themes/
 Icons: **Cosmic-Dossier**, the [Kanagawa icons](https://github.com/Fausto-Korpsvart/Kanagawa-GKT-Theme/tree/main/icons/Kanagawa)
 by Fausto Korpsvart recolored to this palette in
 [cosmic-icon-themes](https://github.com/atraxsrc/cosmic-icon-themes). Folders come in
-three colors: **Rust** ![#953B19](https://placehold.co/12x12/953b19/953b19.png) `#953B19` (default), **Olive** ![#51573B](https://placehold.co/12x12/51573b/51573b.png) `#51573B` and **Ink** ![#242424](https://placehold.co/12x12/242424/242424.png) `#242424` with orange symbols.
+three colors: **Rust** ![#953B19](https://placehold.co/12x12/953b19/953b19.png) `#953B19`, **Olive** ![#51573B](https://placehold.co/12x12/51573b/51573b.png) `#51573B` and **Ink** ![#242424](https://placehold.co/12x12/242424/242424.png) `#242424` (default) with orange symbols.
 
 ![Cosmic-Dossier folder colors](https://raw.githubusercontent.com/atraxsrc/cosmic-icon-themes/main/previews/Cosmic-Dossier.png)
 
 ```bash
-./icons/install.sh                  # Rust folders
-./icons/install.sh --variant Olive  # or Ink
+./icons/install.sh                 # Ink folders
+./icons/install.sh --variant Rust  # or Olive
 ```
 
 It downloads the pack from the latest cosmic-icon-themes release, checks its SHA256,
