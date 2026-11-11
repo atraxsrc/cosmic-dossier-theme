@@ -209,14 +209,13 @@ Firefox and the shell layer do not follow the toggle; those are per-rice files.
 
 | Where | Setting |
 |-------|---------|
-| Fonts | Interface `Maple Mono Normal`, monospace `Maple Mono Normal NFM` |
+| Fonts | Interface `Maple Normal UI`, monospace `Maple Mono Normal`, both in `fonts/` |
 | Icons | Cosmic-Dossier-Ink |
 | Windows | Minimize / maximize buttons hidden, theme applied to GNOME apps |
 | Terminal | Maple Mono 15 (weights 500 / bold 800 / dim 300), opaque, no header bar, Dossier (light scheme) |
 
-Install the [Maple fonts](https://github.com/subframe7536/maple-font/releases)
-(Maple Mono Normal and Maple Mono Normal NFM) and the Cosmic-Dossier icons (see
-Icons below) and import the terminal scheme first, then:
+Run `./fonts/install.sh` (the two COSMIC fonts, shipped in this repo), install the
+Cosmic-Dossier icons (see Icons below) and import the terminal scheme first, then:
 
 ```bash
 ./cosmic/install.sh
@@ -788,7 +787,8 @@ mkdir -p ~/.config/btop/themes && cp btop/Dossier.theme ~/.config/btop/themes/
 # Settings → Wallpaper → Add image → a file from backgrounds/ (see Icons and wallpaper above)
 
 ./icons/install.sh                  # icons (see Icons above)
-# Maple fonts (https://github.com/subframe7536/maple-font), then
+./fonts/install.sh                  # Maple Normal UI + Maple Mono Normal for COSMIC
+# Maple Mono Normal NFM for the terminals (https://github.com/subframe7536/maple-font), then
 # fonts, icons, terminal look from cosmic/config/
 ./cosmic/install.sh
 ```
